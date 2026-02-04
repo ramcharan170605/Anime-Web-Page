@@ -1,0 +1,314 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.background {
+    border-style: solid;
+    border-color: black;
+    border-radius: 9px;
+    border-width: 1px;
+    background-image: radial-gradient(#c0d6e4, #abc9db, #92bcd6, #7492a6);
+}
+
+
+#navbar-button-color-1 {
+    color: black;
+}
+
+#navbar-button-color-2 {
+    color: black;
+}
+
+#navbar-button-color-3 {
+    color: black;
+}
+
+#navbar-button-color-4 {
+    color: black;
+}
+
+.navbar-color {
+    background-color: #455875;
+}
+
+.navbar {
+    border-radius: 8px;
+    border-width: 0px;
+}
+
+.navbar-image {
+    height: 44px;
+    width: 44px;
+    border-radius: 23px;
+    border-width: 0px;
+}
+
+.p-1-h {
+    font-family: "Kentucky Fried";
+    text-align: center;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.info-image {
+    height: 170px;
+    width: 130px;
+    border-radius: 9px;
+}
+
+.author-details {
+    font-family: " Segoe UI";
+    color: #4b84db;
+    font-weight: bold;
+}
+
+.span-element {
+    color: red;
+    text-decoration: underline;
+}
+
+.p-1-ah {
+    font-family: "Comic Sans MS";
+    color: #0f0ce8;
+    font-weight: bold;
+    font-size: 27px;
+}
+
+.story-line {
+    font-family: "Consolas";
+    font-style: italic;
+    color: #3b3102;
+}
+
+.writer-card {
+    border-style: solid;
+    border-width: 3px;
+    border-color: brown;
+}
+
+.size {
+    margin-left: 40px;
+    margin-right: 40px;
+
+}
+
+.translator {
+    color: blue;
+    font-family: "Kentucky Fried";
+}
+
+.button {
+    font-family: "Comic Sans MS";
+    background-color: #1472b5;
+    color: white;
+}
+
+.button-next {
+    font-family: "Comic Sans MS";
+    background-color: #1472b5;
+    color: white;
+}
+
+.background-2 {
+    border-style: solid;
+    border-color: black;
+    border-radius: 9px;
+    border-width: 1px;
+    background-image: radial-gradient(#ebf5f7, #ced9db, #b3c1c4);
+}
+
+.heading-page-2 {
+    color: #3b392e;
+    font-size: 32px;
+    font-weight: bold;
+    font-family: "Ravie Regular";
+}
+
+.anime-card {
+    margin: 10px;
+}
+
+.anime-card-image {
+    height: 270px;
+    width: 90%;
+    border-radius: 8px;
+    border-width: 0px;
+}
+
+.card-description {
+    padding: 5px;
+}
+
+.anime-card-heading {
+    color: #120c0c;
+    font-size: 23px;
+}
+
+.anime-card-paragraph {
+    color: grey;
+    font-size: 18px;
+}
+
+.button {
+    font-family: "Comic Sans MS";
+    background-color: #1472b5;
+    color: white;
+}
+
+.background-3 {
+    background-image: linear-gradient(to top, #252930, #323438, #505459, #3b0617, #610c27);
+    border-style: solid;
+    border-color: white;
+    border-radius: 9px;
+    border-width: 1px;
+}
+
+.intro-card-image {
+    height: 415px;
+    width: 65%;
+    border-radius: 16px;
+}
+
+.intro-card-heading {
+    font-size: 30px;
+    font-weight: bold;
+    color: #e1e8f2;
+}
+
+.intro-card {}
+
+.caption-image {
+    height: 40px;
+    width: 60%;
+}
+
+.intro-card-caption-text {
+    font-weight: bold;
+    color: #e1e8f2;
+}
+
+.intro-card-paragraph {
+    color: #e1e8f2;
+}
+
+.episode-heading {
+    color: #ffffff;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.paragraph-box-1 {
+    padding: 15px;
+    background-color: #181f1d;
+    border-style: solid;
+    border-color: transparent;
+    border-width: 1px;
+    border-radius: 5px;
+}
+
+.episode-paragraph {
+    color: #ffffff;
+    font-size: 24px;
+    padding-left: 10px;
+}
+
+.paragraph-box-2 {
+    padding: 15px;
+    background-color: #0a0d0c;
+    border-style: solid;
+    border-color: transparent;
+    border-width: 1px;
+    border-radius: 5px;
+}
+
+.bg-top-rated {
+    background-image: linear-gradient(to bottom, #b7e9f7, #8db6c2, #6a9b9e);
+}
+
+.card-top-rated {
+    background-color: #d3e6f2;
+    border-radius: 10px;
+    height: 260px;
+}
+
+.youtube-video {
+    height: 10px;
+    width: 20%;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.top-rated-sub-heading {
+    font-size: 18px;
+    font-weight: bold;
+    font-family: Monospace;
+    font-style: italic;
+    color: #455875;
+    margin-top: 25px;
+}
+
+.top-rated-sub-paragraph {
+    font-weight: bold;
+    font-family: Monospace;
+    font-style: italic;
+    color: #455875;
+    margin-top: 20px;
+}
+
+.button-watch-more {
+    background-color: #d3e6f2;
+    color: #080606;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.about-bg {
+    background-image: radial-gradient(#ebf5f7, #ced9db, #b3c1c4);
+}
+
+.about-heading {
+    font-size: 35px;
+    color: #455875;
+    font-style: italic;
+    font-family: monospace;
+    font-weight: bold;
+}
+
+.about-paragraph {
+    font-size: 22px;
+    color: #08140b;
+    font-style: italic;
+    font-family: monospace;
+}
+
+.about-sub-heading {
+    font-size: 32px;
+    font-weight: bold;
+    font-family: "Kentucky Fried";
+    text-align: center;
+    color: #083280;
+}
+
+.evolution-card {
+    height: 120px;
+    width: 55%;
+}
+
+.toriyama-name {
+    color: #08140b;
+    font-weight: bold;
+    font-size: 28px;
+    text-align: center;
+}
+
+.toriyama-photo {
+    height: 290px;
+    margin: auto;
+    border-radius: 5px;
+}
+
+.gokuyt {
+    width: 55%;
+    border-style: solid;
+    border-color: #08140b;
+    border-width: 20px;
+    border-radius: 14px;
+}
